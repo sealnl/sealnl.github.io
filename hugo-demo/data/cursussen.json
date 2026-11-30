@@ -1,0 +1,27 @@
+[
+  {
+    "naam": "Kielboot 1",
+    "beschrijving": "Deze cursus is voor de beginnende zeiler. Tijdens de week maak je kennis met de boot en het water en leer je onder begeleiding van een instructeur de basisvaardigheden van het zeilen.",
+    "afbeelding": "images/zeilboten-op-open-water.jpg"
+  },
+  {
+    "naam": "Kielboot 2",
+    "beschrijving": "Deze cursus is voor zeilers die al wat vaker gezeild hebben en hun vaardigheden willen ontwikkelen. Tijdens de week oefen je de basisvaardigheden verder, leer je moeilijkere manoeuvres en zet je de volgende stap naar zelfstandig zeilen.",
+    "afbeelding": "images/word-2.jpg"
+  },
+  {
+    "naam": "Kielboot 3",
+    "beschrijving": "Ervaren zeilers leren tijdens deze cursus moeilijkere manoeuvres, zoals aanleggen aan lagerwal. Daarnaast oefen je met het aansturen van de bemanning  en leer je keuzes te maken in verschillende situaties op het water.",
+    "afbeelding": "images/zeilboot-1728-met-bemanning.jpg"
+  },
+  {
+    "naam": "Kielboot 4",
+    "beschrijving": "Deze cursus is voor gevorderde zeilers die hun vaardigheden willen perfectioneren. Je leert omgaan met uitdagende situaties en ontwikkelt het inzicht en zelfvertrouwen om in alle omstandigheden zelfstandig en veilig te zeilen.",
+    "afbeelding": "images/word-4.jpg"
+  },
+  {
+    "naam": "SEAL +",
+    "beschrijving": "SEAL+ is onze unieke cursus voor zeilers die hun Kielboot 4-diploma al hebben behaald. Tijdens SEAL+ volg je een afwisselend en uitdagend programma waarin je verschillende kanten van de watersport ontdekt. Je doet bijvoorbeeld ervaring op met motorvaren, kajuitjachten, navigeren en lichtere zeilboten. Hiermee bouw je de skills om ook buiten SEAL het water te verkennen.",
+    "afbeelding": "images/word-5.jpg"
+  }
+]
