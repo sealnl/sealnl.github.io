@@ -1,7 +1,0 @@
-baseURL = "/"
-title = "Vaarschool SEAL"
-theme = "roxo-hugo"
-languageCode = "nl-NL"
-relativeURLs = true
-[markup.goldmark.renderer]
-unsafe = false
